@@ -67,6 +67,8 @@ space-portfolio/
   |- public/
   |- .eslintrc.json
   |- .gitignore
+  |- .next-dev-3001.log
+  |- .next-dev-3001.pid
   |- eslint.config.mjs
   |- netlify.toml
   |- next.config.js
