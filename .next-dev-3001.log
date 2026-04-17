@@ -1,0 +1,17 @@
+
+> space-portfolio@1.0.1 dev
+> next dev --port 3001
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.48.86:3001
+✓ Ready in 195ms
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          10963
+- Dir:          /Users/ishanibassin/Projects/space-portfolio-main
+- Log:          .next/dev/logs/next-development.log
+
+Run kill 10963 to stop it.
+[?25h
